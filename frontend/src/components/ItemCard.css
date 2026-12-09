@@ -1,0 +1,242 @@
+.card-slot {
+  list-style: none;
+  perspective: 1000px;
+}
+
+.card {
+  --rx: 0deg;
+  --ry: 0deg;
+  --mx: 50%;
+  --my: 0%;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(255, 244, 230, 0.05), rgba(255, 244, 230, 0.02));
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transform-style: preserve-3d;
+  transition:
+    transform 0.5s var(--ease-out),
+    border-color 0.3s,
+    box-shadow 0.4s;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    border-color: rgba(255, 140, 60, 0.35);
+    box-shadow:
+      0 24px 60px -24px rgba(0, 0, 0, 0.9),
+      0 0 0 1px rgba(255, 107, 26, 0.1),
+      0 10px 40px -20px rgba(227, 27, 35, 0.6);
+    transition:
+      transform 0.15s linear,
+      border-color 0.3s,
+      box-shadow 0.4s;
+  }
+  .card:hover .art__glyph {
+    transform: translate(-50%, -54%) scale(1.08) rotate(-4deg);
+  }
+  .card:hover .art__bg {
+    transform: scale(1.06);
+  }
+}
+
+/* Cursor spotlight */
+.card__spot {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--mx) var(--my), rgba(255, 170, 90, 0.12), transparent 45%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.card:hover .card__spot {
+  opacity: 1;
+}
+
+.card__art {
+  position: relative;
+  height: 150px;
+  flex: none;
+  border-radius: var(--radius) var(--radius) 0 0;
+  overflow: hidden;
+}
+.card__art .art {
+  position: absolute;
+  inset: 0;
+}
+
+.card__flags {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+  pointer-events: none;
+}
+.flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  backdrop-filter: blur(8px);
+  background: rgba(10, 8, 7, 0.55);
+  border: 1px solid var(--line);
+}
+.flag svg {
+  width: 14px;
+  height: 14px;
+}
+.flag--veg {
+  color: var(--green);
+}
+.flag--spicy {
+  color: var(--orange);
+}
+.flag--serves {
+  color: var(--cream);
+}
+
+.card__body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  padding: 18px 18px 16px;
+  transform: translateZ(30px);
+}
+
+.card__title {
+  font-size: 1.22rem;
+  line-height: 1.15;
+}
+.card__open {
+  text-align: left;
+  font: inherit;
+  letter-spacing: inherit;
+}
+/* The whole card opens the item; the add button sits above this layer. */
+.card__open::after {
+  content: '';
+  position: absolute;
+  inset: -150px 0 0;
+  z-index: 1;
+}
+.card__open:focus-visible {
+  outline: none;
+}
+.card__open:focus-visible::after {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+  border-radius: var(--radius);
+}
+
+.card__desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card__foot {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prices {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.prices__main {
+  font-size: 1.2rem;
+  color: var(--gold);
+}
+.prices--ask {
+  font-size: 0.9rem;
+  color: var(--cream);
+  font-style: italic;
+}
+.prices--multi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.prices__opt {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  color: var(--gold);
+}
+.prices__opt small {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.card__add {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 10px;
+  justify-content: center;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(135deg, #ff7a1a, var(--red));
+  box-shadow: 0 8px 20px -8px rgba(227, 27, 35, 0.9);
+  font-size: 0.8rem;
+  font-weight: 800;
+  transition: transform 0.3s var(--ease-out);
+}
+.card__add svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.4s var(--ease-out);
+}
+.card__add:hover {
+  transform: scale(1.06);
+}
+.card__add:hover svg {
+  transform: rotate(90deg);
+}
+.card__add:active {
+  transform: scale(0.94);
+}
+.card__add--custom {
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  box-shadow: none;
+  padding: 0 10px 0 14px;
+}
+.card__add--custom:hover {
+  border-color: var(--orange);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transform: none !important;
+  }
+}

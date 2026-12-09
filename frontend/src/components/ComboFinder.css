@@ -1,0 +1,201 @@
+.finder {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 28px;
+  margin-top: 26px;
+  padding: 28px;
+  border-radius: calc(var(--radius) + 6px);
+  background:
+    radial-gradient(600px 300px at 0% 0%, rgba(255, 107, 26, 0.14), transparent 60%),
+    linear-gradient(180deg, rgba(255, 244, 230, 0.05), rgba(255, 244, 230, 0.02));
+  border: 1px solid rgba(255, 140, 60, 0.25);
+  overflow: hidden;
+}
+
+.finder__left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.finder__title {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.finder__count {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.finder__count button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  font-weight: 700;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+.finder__count button:hover {
+  border-color: var(--orange);
+  background: rgba(255, 107, 26, 0.12);
+}
+.finder__count output {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 140px;
+  overflow: hidden;
+}
+.finder__count output span {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: 3.4rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  background: var(--flame);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.finder__count small {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.finder__slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold), var(--orange) calc(var(--pct) * 0.6), var(--red) var(--pct), rgba(255, 244, 230, 0.1) var(--pct));
+  cursor: pointer;
+}
+.finder__slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #fff;
+  border: 4px solid var(--red);
+  box-shadow: 0 0 0 6px rgba(227, 27, 35, 0.2);
+}
+.finder__slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 4px solid var(--red);
+}
+
+.finder__seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  min-height: 30px;
+}
+.seat {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  color: var(--faint);
+  border: 1px dashed var(--line-strong);
+}
+.seat svg {
+  width: 15px;
+  height: 15px;
+}
+.seat--on {
+  color: #fff;
+  border: 0;
+  background: linear-gradient(135deg, var(--orange), var(--red));
+}
+
+.finder__right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+  border-radius: var(--radius);
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--line);
+}
+.finder__label {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.finder__plan {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 40px;
+}
+.finder__plan li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 700;
+}
+.finder__plan li b {
+  color: var(--gold);
+}
+.finder__plan li span {
+  margin-left: auto;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.finder__totals {
+  display: flex;
+  gap: 28px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line-strong);
+}
+.finder__totals small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.finder__total {
+  font-family: var(--display);
+  font-size: 2rem;
+  color: var(--gold);
+}
+.finder__pp {
+  font-family: var(--display);
+  font-size: 1.4rem;
+  color: var(--cream);
+}
+.finder__extra {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.finder__right .btn {
+  margin-top: auto;
+}
+
+@media (max-width: 860px) {
+  .finder {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .finder__right {
+    padding: 18px;
+  }
+}

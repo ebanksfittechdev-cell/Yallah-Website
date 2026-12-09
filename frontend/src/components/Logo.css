@@ -1,0 +1,49 @@
+.logo {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 8px 30px rgba(227, 27, 35, 0.35));
+}
+
+.logo__flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+.logo--animated .logo__flame--l {
+  animation: flicker-l 2.6s ease-in-out infinite;
+}
+.logo--animated .logo__flame--r {
+  animation: flicker-l 2.3s ease-in-out -1.1s infinite;
+}
+
+.logo--animated .logo__sheen {
+  animation: sheen 3.2s linear infinite;
+}
+.logo--animated .logo__sheen--2 {
+  animation-delay: -1.6s;
+}
+
+@keyframes flicker-l {
+  0%,
+  100% {
+    transform: scale(1, 1) skewX(0deg);
+  }
+  25% {
+    transform: scale(0.97, 1.06) skewX(-2deg);
+  }
+  50% {
+    transform: scale(1.02, 0.95) skewX(1.5deg);
+  }
+  75% {
+    transform: scale(0.98, 1.04) skewX(-1deg);
+  }
+}
+
+@keyframes sheen {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(160px);
+  }
+}

@@ -1,0 +1,51 @@
+.status {
+  --c: var(--green);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.45em 0.95em;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: color-mix(in srgb, var(--c) 10%, rgba(0, 0, 0, 0.35));
+  border: 1px solid color-mix(in srgb, var(--c) 35%, transparent);
+  backdrop-filter: blur(8px);
+}
+.status--soon {
+  --c: var(--gold);
+}
+.status--closed {
+  --c: #ff6b6b;
+}
+.status strong {
+  color: var(--c);
+  font-weight: 800;
+}
+.status__detail {
+  color: var(--muted);
+}
+.status__dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.status--open .status__dot::after,
+.status--soon .status__dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--c);
+  animation: ping 1.8s var(--ease-out) infinite;
+}
+@keyframes ping {
+  from {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}

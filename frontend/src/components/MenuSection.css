@@ -1,0 +1,97 @@
+.msec {
+  padding: 72px 0 24px;
+  scroll-margin-top: calc(var(--header-h) + var(--toolbar-h) + 8px);
+}
+
+.msec__head {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 28px;
+  align-items: end;
+  margin-bottom: 30px;
+}
+
+.msec__num {
+  font-family: var(--display);
+  font-size: clamp(4rem, 9vw, 7.5rem);
+  line-height: 0.8;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 107, 26, 0.45);
+  user-select: none;
+}
+
+.msec__titles {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.msec__title {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  position: relative;
+  padding: 0.12em 0.55em 0.18em 0.4em;
+  margin-left: -0.3em;
+  color: #fff;
+  /* Brush stroke, like the printed menu's section banners */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60' preserveAspectRatio='none'%3E%3Cpath fill='%23e31b23' d='M10 12C70 3 150 9 205 5s125-4 187 4l-9 10 13 9-11 9 9 12c-60 7-140 2-197 6S60 59 8 52l9-9-13-8 12-8-9-9z'/%3E%3Cpath fill='%23b5121a' d='M30 46c80 4 210-2 330 1-120 6-250 6-330-1zM50 13c90-6 200-3 300 0-100 2-200 4-300 0z'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.msec__note {
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.msec__hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.msec__hints li {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--cream);
+  background: rgba(255, 182, 39, 0.08);
+  border: 1px dashed rgba(255, 182, 39, 0.35);
+}
+
+.msec__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+.msec__grid--solo {
+  grid-template-columns: minmax(260px, 420px);
+}
+
+@media (max-width: 760px) {
+  .msec {
+    padding-top: 52px;
+  }
+  .msec__head {
+    grid-template-columns: 1fr;
+  }
+  .msec__num {
+    position: absolute;
+    right: 0;
+    top: -10px;
+    font-size: 4.5rem;
+    opacity: 0.6;
+  }
+  .msec__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}

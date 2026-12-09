@@ -1,0 +1,69 @@
+id,section,name,description,size 1,price 1,size 2,price 2,size 3,price 3,tags,icon,serves,featured,available
+bowl-chicken-shawarma,bowls,Chicken Shawarma,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and yallah sauce.",,13.99,,,,,"chicken, spicy",,,yes,yes
+bowl-beef-shawarma,bowls,Beef Shawarma,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and yallah sauce.",,14.99,,,,,"beef, spicy",,,,yes
+bowl-beef-kafta,bowls,Beef Kafta,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and yallah sauce.",,14.99,,,,,"beef, spicy",,,,yes
+bowl-shrimp-kabob,bowls,Shrimp Kabob,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and yallah sauce.",,16.99,,,,,"shrimp, spicy",,,,yes
+bowl-chicken-kabob,bowls,Chicken Kabob,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and yallah sauce.",,13.99,,,,,"chicken, spicy",,,,yes
+bowl-gyro,bowls,Gyro,"Topped with tomatoes, red onions, feta, hummus, cucumbers, garlic, beets, olives, pita chips, pickled turnips, and yallah sauce.",,15.99,,,,,"beef, spicy",,,,yes
+bowl-falafel,bowls,Falafel,"Topped with tomatoes, cucumbers, red onion, parsley, hummus, garlic, turnips, pita chips and tahini sauce.",,13.49,,,,,"veg, spicy",,,,yes
+bowl-chicken-cream-chop,bowls,Chicken Cream Chop,"Topped with tomatoes, pickled cabbage, red onion, cucumbers, hummus, garlic, turnips, pita chips and yallah sauce.",,14.49,,,,,"chicken, spicy",,,,yes
+wrap-chicken-shawarma,wraps,Chicken Shawarma,"Flavorful and tender marinated chicken cooked on a rotating spit. Served with lettuce, pickles and garlic sauce on pita.",,7.49,,,,,chicken,,,,yes
+wrap-beef-shawarma,wraps,Beef Shawarma,"Juicy slices of marinated beef, cooked on a rotating spit. Served with onion, pickled turnips, lettuce, tomatoes and tahini sauce in a pita.",,8.49,,,,,beef,,,yes,yes
+wrap-beef-kabob,wraps,Beef Kabob,"Tender chunks of beef marinated and charbroiled. Served on pita with hummus, tomatoes, turnips, and parsley.",,8.49,,,,,beef,,,,yes
+wrap-kafta,wraps,Kafta Sandwich,"Juicy ground beef seasoned and charbroiled. Served with onion, pickled turnips, tomatoes and hummus in a pita.",,8.49,,,,,beef,,,,yes
+wrap-chicken-kabob,wraps,Chicken Kabob,"Chicken breast marinated and charbroiled. Served on a pita with garlic, pickles, lettuce and tomatoes.",,7.49,,,,,chicken,,,,yes
+wrap-gyro,wraps,Gyro,"Beef/lamb gyro meat cut off a rotating spit. Served with tomatoes, onions, lettuce, and tzatziki sauce on a pita.",,8.49,,,,,beef,,,,yes
+wrap-falafel,wraps,Falafel,"Vegetarian chickpea patty, your choice of baked or fried. Served with lettuce, tomatoes, pickled turnips, pickles, parsley and tahini sauce.",,6.99,,,,,veg,,,,yes
+wrap-super-falafel,wraps,Super Falafel,"Vegetarian chickpea patty, your choice of baked or fried. Served with hummus, tabbouleh, and pickles in a pita.",,7.49,,,,,veg,,,,yes
+wrap-chicken-cream-chop,wraps,Chicken Cream Chop,"Chicken breast fried in seasoned breading. Served with lettuce, tomatoes, pickled cabbage, and homemade ranch dressing.",,7.99,,,,,chicken,,,,yes
+wrap-buffalo-chicken,wraps,Buffalo Chicken Wrap,"Chicken tenders wrapped with homemade buffalo ranch, lettuce, cheese, tomatoes, and pickles.",,7.99,,,,,chicken,,,,yes
+wrap-greek,wraps,Greek Wrap,"Your choice of chicken kabob or gyro meat. Served with feta, beets, lettuce, tomatoes, onions and Greek dressing on saj bread.",,8.49,,,,,"chicken, beef",,,,yes
+bite-box,bite-box,Bite Box,"Saj sandwiches cut into bite size pieces with fries, pickles and dipping sauces. Choose your sandwich: chicken shawarma or beef shawarma. Or mix it up!",Small,,Medium,,Large,,"chicken, beef",,,,yes
+dinner-chicken-shawarma,dinners,Chicken Shawarma,,,18.49,,,,,chicken,,,,yes
+dinner-beef-shawarma,dinners,Beef Shawarma,,,19.49,,,,,beef,,,,yes
+dinner-chicken-kabob,dinners,Chicken Kabob,2 skewers of marinated chicken breast charbroiled.,,18.99,,,,,chicken,skewer,,,yes
+dinner-beef-kabob,dinners,Beef Kabob,2 skewers of marinated beef chunks charbroiled.,,20.99,,,,,beef,skewer,,yes,yes
+dinner-gyro,dinners,Gyro,,,18.49,,,,,beef,,,,yes
+dinner-kafta,dinners,Kafta,2 skewers of ground seasoned beef charbroiled.,,18.99,,,,,beef,skewer,,,yes
+dinner-cream-chop,dinners,Cream Chop,,,18.49,,,,,chicken,,,,yes
+dinner-shrimp-kabob,dinners,Shrimp Kabob,2 skewers of marinated shrimp grilled.,,19.49,,,,,shrimp,skewer,,,yes
+dinner-meat-grape-leaves,dinners,Meat Grape Leaves,6 pieces of meat grape leaves.,,17.99,,,,,beef,leaf,,,yes
+dinner-veggie-grape-leaves,dinners,Veggie Grape Leaves,6 pieces of veggie grape leaves.,,16.99,,,,,veg,leaf,,,yes
+family-3,family,Combo for 3,"1 chicken kabob, 1 beef kabob, 2 kafta, portion of chicken cream chop, chicken and beef shawarma.",,49.99,,,,,"chicken, beef",,3,,yes
+family-5,family,Combo for 5,"2 chicken kabob, 2 beef kabob, 3 kafta, 2 portions chicken cream chop, chicken and beef shawarma.",,69.99,,,,,"chicken, beef",,5,yes,yes
+family-7,family,Combo for 7,"3 chicken kabob, 3 beef kabob, 3 kafta, 3 portions cream chop, chicken and beef shawarma.",,89.99,,,,,"chicken, beef",,7,,yes
+weso-quesadilla,quesadillas,Weso's Quesadilla,"Chicken, beef or shrimp quesadillas with peppers, onions, mushrooms, loads of cheese and yallah’s special sauces.",,16.99,,,,,"chicken, beef, shrimp",,,yes,yes
+lentil-soup,appetizers,Lentil Soup,,Cup,4.49,Bowl,5.99,Quart,11.49,veg,soup,,,yes
+app-hummus,appetizers,Hummus,"Chickpeas whipped with lemon, garlic, and tahini.",Small,7.99,Large,10.49,,,"veg, spicy",dip,,,yes
+app-garlic,appetizers,Garlic Sauce,Whipped garlic with oil and lemon.,Small,5.99,Large,8.99,,,veg,dip,,,yes
+app-baba,appetizers,Baba Ghanouge,"Charred eggplant blended with tahini, garlic and lemon.",Small,6.99,Large,9.49,,,veg,dip,,,yes
+app-falafel,appetizers,Falafel,"Vegetarian chickpea patty seasoned, your choice of baked or fried.",4 piece,6.99,12 piece,15.49,,,veg,falafel,,yes,yes
+app-kibbee,appetizers,Fried Kibbee,Traditional fried Lebanese kibbee balls made with bulgur wheat and seasoned ground beef and onion filling.,5 piece,11.49,,,,,beef,falafel,,,yes
+app-spinach-pie,appetizers,Spinach Pie,,2 piece,3.99,12 piece,15.99,,,veg,pie,,,yes
+app-meat-pie,appetizers,Meat Pie,,2 piece,4.99,12 piece,17.99,,,beef,pie,,,yes
+app-meat-grape-leaves,appetizers,Meat Grape Leaves,,6 piece,12.99,,,,,beef,leaf,,,yes
+app-veg-grape-leaves,appetizers,Vegetarian Grape Leaves,,6 piece,11.99,,,,,veg,leaf,,,yes
+app-cheese-rolls,appetizers,Cheese Rolls,"Phyllo dough filled with Syrian cheese and parsley, deep fried.",5 piece,10.99,,,,,veg,roll,,,yes
+salad-fattoush,salads,Fattoush,"Lettuce, tomatoes, red cabbage, cucumber, onions, parsley and pita chips. Served with fattoush dressing.",Small,6.49,Large,9.49,,,veg,,,yes,yes
+salad-tabbouleh,salads,Tabbouleh,"Parsley, tomatoes, onion, and cracked wheat or quinoa mixed with a lemon olive oil dressing.",Small,7.99,Large,10.99,,,veg,,,,yes
+salad-greek,salads,Greek,"Lettuce, tomatoes, cucumbers, beets, feta, chickpeas, pepperoni, olives and onion.",Small,8.99,Large,12.99,,,,,,,yes
+salad-house,salads,House,"Lettuce, tomatoes, cucumbers with choice of dressing.",Small,5.99,Large,8.49,,,veg,,,,yes
+side-rice,sides,Rice,,,3.99,,,,,veg,grain,,,yes
+side-fries,sides,Fries,,,3.99,,,,,veg,,,,yes
+side-garlic,sides,2 oz Garlic,,,1.99,,,,,veg,dip,,,yes
+side-dressing,sides,2 oz Dressing,,,0.75,,,,,veg,dip,,,yes
+side-bulgur,sides,Bulgur Wheat,,,3.99,,,,,veg,grain,,,yes
+side-spicy-potatoes,sides,Spicy Potatoes,,,6.99,,,,,veg,,,,yes
+side-beef-kabob,sides,Beef Kabob,,,7.99,,,,,beef,skewer,,,yes
+side-chicken-kabob,sides,Chicken Kabob,,,6.99,,,,,chicken,skewer,,,yes
+side-cream-chop,sides,Cream Chop,,,6.99,,,,,chicken,plate,,,yes
+side-beef-shawarma,sides,Beef Shawarma,,,7.99,,,,,beef,plate,,,yes
+side-chicken-shawarma,sides,Chicken Shawarma,,,6.99,,,,,chicken,plate,,,yes
+side-kafta,sides,Kafta Kabob,,,6.99,,,,,beef,skewer,,,yes
+side-shrimp,sides,Shrimp,,,7.99,,,,,shrimp,shrimp,,,yes
+side-yallah-fries,sides,Yallah Fries,"Cajun season fries, topped with cheddar, mozzarella, feta cheese, yallah sauce, boom boom sauce and a sprinkle of parsley on top.",,10.99,,,,,veg,,,yes,yes
+kids-tenders,kids,Chicken Tenders,With fries or rice.,,7.99,,,,,chicken,,,,yes
+dessert-rice-pudding,sweets,Rice Pudding,,,3.99,,,,,veg,pudding,,,yes
+dessert-baklava,sweets,Baklava,,,2.99,,,,,veg,baklava,,yes,yes
+dessert-super-shake,sweets,Super Shake,,,10,,,,,veg,,,yes,yes
+drink-beverage,sweets,Beverages,,,2.49,,,,,veg,bottle,,,yes
